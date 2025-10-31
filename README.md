@@ -141,28 +141,3 @@ node ./count/convert-trace-to-swagger-config.js
 #   Используйте в качестве источника директорию из outputDir конфигурации
 #   (по умолчанию: ./count/swagger-coverage-output)
 ```
-
-## 🔄 Интеграция с BackTest
-
-Система автоматически:
-1. Запускает тесты из `../../tests/`
-2. Извлекает HTTP запросы из trace файлов
-3. Конвертирует в формат swagger-coverage
-4. Анализирует покрытие API
-5. Генерирует отчеты
-
-## 📊 Примеры использования
-
-### Анализ покрытия Petstore API:
-```bash
-# 1. Запустите тесты с трассировкой
-cd ../../tests
-npx playwright test petstore-apicover.spec.js
-
-# 2. Конвертируйте trace в swagger-coverage
-cd ../exp/coverage
-./run-converter.sh
-
-# 3. Просмотрите результаты
-ls -la swagger-coverage-output/petstore3.swagger.io/
-```
