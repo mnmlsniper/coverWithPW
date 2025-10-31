@@ -1,0 +1,695 @@
+{
+  "extractedAt": "2025-10-30T16:57:57.598Z",
+  "totalRequests": 20,
+  "requests": [
+    {
+      "timestamp": "2025-10-30T16:55:58.371Z",
+      "duration": 1194.696,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/api/articles?limit=3&offset=0",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "accept": "*/*",
+          "accept-encoding": "gzip,deflate,br"
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "Server": "nginx/1.22.1",
+          "Date": "Thu, 30 Oct 2025 16:55:59 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "1403",
+          "Connection": "keep-alive",
+          "X-Powered-By": "Express",
+          "Access-Control-Allow-Origin": "*",
+          "ETag": "W/\"57b-up0cObIb5QeWwOvCPcN1VfYrOeM\""
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:55:58.359Z",
+      "duration": 1373.016,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/api/tags",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "accept": "*/*",
+          "accept-encoding": "gzip,deflate,br"
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "Server": "nginx/1.22.1",
+          "Date": "Thu, 30 Oct 2025 16:55:59 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "52587",
+          "Connection": "keep-alive",
+          "X-Powered-By": "Express",
+          "Access-Control-Allow-Origin": "*",
+          "ETag": "W/\"cd6b-dK0Nm4vekB0qyjWXaYzQsUMzkss\""
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:55:58.376Z",
+      "duration": 1133.047,
+      "request": {
+        "method": "POST",
+        "url": "https://realworld.qa.guru/api/users/login",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "accept": "*/*",
+          "accept-encoding": "gzip,deflate,br",
+          "content-type": "application/json",
+          "content-length": "59"
+        },
+        "body": "",
+        "cookies": []
+      },
+      "response": {
+        "status": 404,
+        "statusText": "Not Found",
+        "headers": {
+          "Server": "nginx/1.22.1",
+          "Date": "Thu, 30 Oct 2025 16:55:59 GMT",
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "53",
+          "Connection": "keep-alive",
+          "X-Powered-By": "Express",
+          "Access-Control-Allow-Origin": "*",
+          "ETag": "W/\"35-6MTqo5WH5ufStoT/4MjnNw84C/0\""
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:55:58.633Z",
+      "duration": 2121.307,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/",
+        "headers": {
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+          "Accept-Encoding": "gzip, deflate, br, zstd",
+          "Accept-Language": "en-US",
+          "Connection": "keep-alive",
+          "Host": "realworld.qa.guru",
+          "Sec-Fetch-Dest": "document",
+          "Sec-Fetch-Mode": "navigate",
+          "Sec-Fetch-Site": "none",
+          "Sec-Fetch-User": "?1",
+          "Upgrade-Insecure-Requests": "1",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Windows\""
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "Access-Control-Allow-Origin": "*",
+          "Cache-Control": "public, max-age=0",
+          "Connection": "keep-alive",
+          "Content-Encoding": "gzip",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Date": "Thu, 30 Oct 2025 16:55:59 GMT",
+          "ETag": "W/\"5e0-198c44e594c\"",
+          "Last-Modified": "Tue, 19 Aug 2025 21:48:45 GMT",
+          "Server": "nginx/1.22.1",
+          "Transfer-Encoding": "chunked",
+          "X-Powered-By": "Express"
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:55:59.817Z",
+      "duration": 765.745,
+      "request": {
+        "method": "GET",
+        "url": "https://fonts.googleapis.com/css?family=Titillium+Web:700|Source+Serif+Pro:400,700|Merriweather+Sans:400,700|Source+Sans+Pro:400,300,600,700,300italic,400italic,600italic,700italic",
+        "headers": {
+          ":authority": "fonts.googleapis.com",
+          ":method": "GET",
+          ":path": "/css?family=Titillium+Web:700|Source+Serif+Pro:400,700|Merriweather+Sans:400,700|Source+Sans+Pro:400,300,600,700,300italic,400italic,600italic,700italic",
+          ":scheme": "https",
+          "accept": "text/css,*/*;q=0.1",
+          "accept-encoding": "gzip, deflate, br, zstd",
+          "accept-language": "en-US",
+          "priority": "u=0",
+          "referer": "https://realworld.qa.guru/",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Windows\"",
+          "sec-fetch-dest": "style",
+          "sec-fetch-mode": "no-cors",
+          "sec-fetch-site": "cross-site",
+          "sec-fetch-storage-access": "active",
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": 200,
+        "statusText": "",
+        "headers": {
+          "access-control-allow-origin": "*",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "cache-control": "private, max-age=86400, stale-while-revalidate=604800",
+          "content-encoding": "gzip",
+          "content-type": "text/css; charset=utf-8",
+          "cross-origin-opener-policy": "same-origin-allow-popups",
+          "cross-origin-resource-policy": "cross-origin",
+          "date": "Thu, 30 Oct 2025 16:56:00 GMT",
+          "expires": "Thu, 30 Oct 2025 16:56:00 GMT",
+          "last-modified": "Thu, 30 Oct 2025 16:41:11 GMT",
+          "link": "<https://fonts.gstatic.com>; rel=preconnect; crossorigin",
+          "server": "ESF",
+          "strict-transport-security": "max-age=31536000",
+          "timing-allow-origin": "*",
+          "vary": "Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-xss-protection": "0"
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:55:59.817Z",
+      "duration": 467.178,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/ionicons-v2.0.1/css/ionicons.min.css",
+        "headers": {
+          "Accept": "text/css,*/*;q=0.1",
+          "Accept-Encoding": "gzip, deflate, br, zstd",
+          "Accept-Language": "en-US",
+          "Connection": "keep-alive",
+          "Host": "realworld.qa.guru",
+          "Referer": "https://realworld.qa.guru/",
+          "Sec-Fetch-Dest": "style",
+          "Sec-Fetch-Mode": "no-cors",
+          "Sec-Fetch-Site": "same-origin",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Windows\""
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Access-Control-Allow-Origin": "*",
+          "Cache-Control": "public, max-age=0",
+          "Connection": "keep-alive",
+          "Content-Length": "51284",
+          "Content-Type": "text/css; charset=UTF-8",
+          "Date": "Thu, 30 Oct 2025 16:56:00 GMT",
+          "ETag": "W/\"c854-198c44e5888\"",
+          "Last-Modified": "Tue, 19 Aug 2025 21:48:45 GMT",
+          "Server": "nginx/1.22.1",
+          "X-Powered-By": "Express"
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:55:59.818Z",
+      "duration": 1357.027,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/assets/index-60ed4b97.css",
+        "headers": {
+          "Accept": "text/css,*/*;q=0.1",
+          "Accept-Encoding": "gzip, deflate, br, zstd",
+          "Accept-Language": "en-US",
+          "Connection": "keep-alive",
+          "Host": "realworld.qa.guru",
+          "Referer": "https://realworld.qa.guru/",
+          "Sec-Fetch-Dest": "style",
+          "Sec-Fetch-Mode": "no-cors",
+          "Sec-Fetch-Site": "same-origin",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Windows\""
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Access-Control-Allow-Origin": "*",
+          "Cache-Control": "public, max-age=0",
+          "Connection": "keep-alive",
+          "Content-Length": "291",
+          "Content-Type": "text/css; charset=UTF-8",
+          "Date": "Thu, 30 Oct 2025 16:56:00 GMT",
+          "ETag": "W/\"123-198c44e594c\"",
+          "Last-Modified": "Tue, 19 Aug 2025 21:48:45 GMT",
+          "Server": "nginx/1.22.1",
+          "X-Powered-By": "Express"
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:55:59.817Z",
+      "duration": 477.996,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/main.css",
+        "headers": {
+          "Accept": "text/css,*/*;q=0.1",
+          "Accept-Encoding": "gzip, deflate, br, zstd",
+          "Accept-Language": "en-US",
+          "Connection": "keep-alive",
+          "Host": "realworld.qa.guru",
+          "Referer": "https://realworld.qa.guru/",
+          "Sec-Fetch-Dest": "style",
+          "Sec-Fetch-Mode": "no-cors",
+          "Sec-Fetch-Site": "same-origin",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Windows\""
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Access-Control-Allow-Origin": "*",
+          "Cache-Control": "public, max-age=0",
+          "Connection": "keep-alive",
+          "Content-Length": "129983",
+          "Content-Type": "text/css; charset=UTF-8",
+          "Date": "Thu, 30 Oct 2025 16:56:00 GMT",
+          "ETag": "W/\"1fbbf-198c44e5888\"",
+          "Last-Modified": "Tue, 19 Aug 2025 21:48:45 GMT",
+          "Server": "nginx/1.22.1",
+          "X-Powered-By": "Express"
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:55:59.818Z",
+      "duration": 1841.2930000000001,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/assets/index-26d29e54.js",
+        "headers": {
+          "Accept": "*/*",
+          "Accept-Encoding": "gzip, deflate, br, zstd",
+          "Accept-Language": "en-US",
+          "Connection": "keep-alive",
+          "Host": "realworld.qa.guru",
+          "Origin": "https://realworld.qa.guru",
+          "Referer": "https://realworld.qa.guru/",
+          "Sec-Fetch-Dest": "script",
+          "Sec-Fetch-Mode": "cors",
+          "Sec-Fetch-Site": "same-origin",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Windows\""
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Access-Control-Allow-Origin": "*",
+          "Cache-Control": "public, max-age=0",
+          "Connection": "keep-alive",
+          "Content-Length": "249640",
+          "Content-Type": "application/javascript; charset=UTF-8",
+          "Date": "Thu, 30 Oct 2025 16:56:00 GMT",
+          "ETag": "W/\"3cf28-198c44e594c\"",
+          "Last-Modified": "Tue, 19 Aug 2025 21:48:45 GMT",
+          "Server": "nginx/1.22.1",
+          "X-Powered-By": "Express"
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:56:01.147Z",
+      "duration": 266.695,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/api/articles?limit=3&&offset=0",
+        "headers": {
+          "Accept": "*/*",
+          "Accept-Encoding": "gzip, deflate, br, zstd",
+          "Accept-Language": "en-US",
+          "Connection": "keep-alive",
+          "Host": "realworld.qa.guru",
+          "Referer": "https://realworld.qa.guru/",
+          "Sec-Fetch-Dest": "empty",
+          "Sec-Fetch-Mode": "cors",
+          "Sec-Fetch-Site": "same-origin",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Windows\""
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "Access-Control-Allow-Origin": "*",
+          "Connection": "keep-alive",
+          "Content-Length": "1403",
+          "Content-Type": "application/json; charset=utf-8",
+          "Date": "Thu, 30 Oct 2025 16:56:01 GMT",
+          "ETag": "W/\"57b-up0cObIb5QeWwOvCPcN1VfYrOeM\"",
+          "Server": "nginx/1.22.1",
+          "X-Powered-By": "Express"
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:56:01.141Z",
+      "duration": 430.245,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/ionicons-v2.0.1/fonts/ionicons.ttf?v=2.0.1",
+        "headers": {
+          "Accept": "*/*",
+          "Accept-Encoding": "gzip, deflate, br, zstd",
+          "Accept-Language": "en-US",
+          "Connection": "keep-alive",
+          "Host": "realworld.qa.guru",
+          "Origin": "https://realworld.qa.guru",
+          "Referer": "https://realworld.qa.guru/ionicons-v2.0.1/css/ionicons.min.css",
+          "Sec-Fetch-Dest": "font",
+          "Sec-Fetch-Mode": "cors",
+          "Sec-Fetch-Site": "same-origin",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Windows\""
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Access-Control-Allow-Origin": "*",
+          "Cache-Control": "public, max-age=0",
+          "Connection": "keep-alive",
+          "Content-Length": "188508",
+          "Content-Type": "font/ttf",
+          "Date": "Thu, 30 Oct 2025 16:56:01 GMT",
+          "ETag": "W/\"2e05c-198c44e5888\"",
+          "Last-Modified": "Tue, 19 Aug 2025 21:48:45 GMT",
+          "Server": "nginx/1.22.1",
+          "X-Powered-By": "Express"
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:56:01.329Z",
+      "duration": 299.24300000000005,
+      "request": {
+        "method": "POST",
+        "url": "https://realworld.qa.guru/api/users",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "Accept-Encoding": "gzip, deflate, br, zstd",
+          "Accept-Language": "en-US",
+          "Connection": "keep-alive",
+          "Content-Length": "101",
+          "Content-Type": "application/json",
+          "Host": "realworld.qa.guru",
+          "Origin": "https://realworld.qa.guru",
+          "Referer": "https://realworld.qa.guru/",
+          "Sec-Fetch-Dest": "empty",
+          "Sec-Fetch-Mode": "cors",
+          "Sec-Fetch-Site": "same-origin",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Windows\""
+        },
+        "body": "",
+        "cookies": []
+      },
+      "response": {
+        "status": 201,
+        "statusText": "Created",
+        "headers": {
+          "Access-Control-Allow-Origin": "*",
+          "Connection": "keep-alive",
+          "Content-Length": "316",
+          "Content-Type": "application/json; charset=utf-8",
+          "Date": "Thu, 30 Oct 2025 16:56:01 GMT",
+          "ETag": "W/\"13c-C2jT1Fk5A0QTJukUq9kRlns8CbU\"",
+          "Server": "nginx/1.22.1",
+          "X-Powered-By": "Express"
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:56:01.140Z",
+      "duration": -1,
+      "request": {
+        "method": "GET",
+        "url": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPDcZTIAOhVxoMyOr9n_E7ffHjDGItzYw.woff2",
+        "headers": {
+          "Origin": "https://realworld.qa.guru",
+          "sec-ch-ua-platform": "\"Windows\"",
+          "Referer": "https://fonts.googleapis.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "Accept-Language": "en-US",
+          "sec-ch-ua-mobile": "?0"
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": -1,
+        "statusText": "",
+        "headers": {},
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:56:01.140Z",
+      "duration": -1,
+      "request": {
+        "method": "GET",
+        "url": "https://fonts.gstatic.com/s/sourcesanspro/v23/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu.woff2",
+        "headers": {
+          "Origin": "https://realworld.qa.guru",
+          "sec-ch-ua-platform": "\"Windows\"",
+          "Referer": "https://fonts.googleapis.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "Accept-Language": "en-US",
+          "sec-ch-ua-mobile": "?0"
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": -1,
+        "statusText": "",
+        "headers": {},
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:56:01.142Z",
+      "duration": -1,
+      "request": {
+        "method": "GET",
+        "url": "https://fonts.gstatic.com/s/sourcesanspro/v23/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7l.woff2",
+        "headers": {
+          "Origin": "https://realworld.qa.guru",
+          "sec-ch-ua-platform": "\"Windows\"",
+          "Referer": "https://fonts.googleapis.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "Accept-Language": "en-US",
+          "sec-ch-ua-mobile": "?0"
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": -1,
+        "statusText": "",
+        "headers": {},
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:56:01.142Z",
+      "duration": -1,
+      "request": {
+        "method": "GET",
+        "url": "https://fonts.gstatic.com/s/sourcesanspro/v23/6xK1dSBYKcSV-LCoeQqfX1RYOo3qPZ7nsDI.woff2",
+        "headers": {
+          "Origin": "https://realworld.qa.guru",
+          "sec-ch-ua-platform": "\"Windows\"",
+          "Referer": "https://fonts.googleapis.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "Accept-Language": "en-US",
+          "sec-ch-ua-mobile": "?0"
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": -1,
+        "statusText": "",
+        "headers": {},
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:56:01.147Z",
+      "duration": 424.82,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/api/tags",
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "Accept-Encoding": "gzip, deflate, br, zstd",
+          "Accept-Language": "en-US",
+          "Connection": "keep-alive",
+          "Host": "realworld.qa.guru",
+          "Referer": "https://realworld.qa.guru/",
+          "Sec-Fetch-Dest": "empty",
+          "Sec-Fetch-Mode": "cors",
+          "Sec-Fetch-Site": "same-origin",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Windows\""
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "Access-Control-Allow-Origin": "*",
+          "Connection": "keep-alive",
+          "Content-Length": "52587",
+          "Content-Type": "application/json; charset=utf-8",
+          "Date": "Thu, 30 Oct 2025 16:56:01 GMT",
+          "ETag": "W/\"cd6b-dK0Nm4vekB0qyjWXaYzQsUMzkss\"",
+          "Server": "nginx/1.22.1",
+          "X-Powered-By": "Express"
+        },
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:56:01.635Z",
+      "duration": -1,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/api/articles/feed?limit=3&&offset=0",
+        "headers": {
+          "sec-ch-ua-platform": "\"Windows\"",
+          "Authorization": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InVzZXIxNzYxODQzMzU4NjIyIiwiZW1haWwiOiJ1c2VyMTc2MTg0MzM1ODYyMkBleGFtcGxlLmNvbSIsImlhdCI6MTc2MTg0MzM2MX0.tyQvj_NwkyBQO219udfyvNR50HGPM77vn7mJVJSR2-I",
+          "Referer": "https://realworld.qa.guru/",
+          "Accept-Language": "en-US",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "Accept": "application/json, text/plain, */*"
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": -1,
+        "statusText": "",
+        "headers": {},
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:56:01.635Z",
+      "duration": -1,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/api/tags",
+        "headers": {
+          "sec-ch-ua-platform": "\"Windows\"",
+          "Referer": "https://realworld.qa.guru/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "Accept": "application/json, text/plain, */*",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "Accept-Language": "en-US",
+          "sec-ch-ua-mobile": "?0"
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": -1,
+        "statusText": "",
+        "headers": {},
+        "cookies": []
+      }
+    },
+    {
+      "timestamp": "2025-10-30T16:56:01.635Z",
+      "duration": -1,
+      "request": {
+        "method": "GET",
+        "url": "https://realworld.qa.guru/api/user",
+        "headers": {
+          "sec-ch-ua-platform": "\"Windows\"",
+          "Authorization": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InVzZXIxNzYxODQzMzU4NjIyIiwiZW1haWwiOiJ1c2VyMTc2MTg0MzM1ODYyMkBleGFtcGxlLmNvbSIsImlhdCI6MTc2MTg0MzM2MX0.tyQvj_NwkyBQO219udfyvNR50HGPM77vn7mJVJSR2-I",
+          "Referer": "https://realworld.qa.guru/",
+          "Accept-Language": "en-US",
+          "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36",
+          "Accept": "application/json, text/plain, */*"
+        },
+        "cookies": []
+      },
+      "response": {
+        "status": -1,
+        "statusText": "",
+        "headers": {},
+        "cookies": []
+      }
+    }
+  ]
+}

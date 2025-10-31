@@ -1,0 +1,32 @@
+{
+  "traceDir": "../test-results",
+  "outputDir": "swagger-coverage-output",
+  "format": "openapi3",
+  "outputFormat": "json",
+  "includeExamples": true,
+  "includeRequestBody": true,
+  "includeResponseBody": true,
+  "maxBodySize": 1048576,
+  "maskSensitiveData": true,
+  "sensitiveFields": [
+    "password",
+    "token",
+    "authorization",
+    "cookie",
+    "secret",
+    "key",
+    "api-key"
+  ],
+  "excludeHeaders": [
+    "content-length",
+    "host",
+    "connection",
+    "user-agent",
+    "accept-encoding"
+  ],
+  "requiredHeaders": [
+    "authorization",
+    "content-type",
+    "accept"
+  ]
+}
